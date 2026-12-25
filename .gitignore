@@ -1,7 +1,7 @@
 # VS Code
 .vscode/
 
-# Operating system
+# Operating System
 .DS_Store
 Thumbs.db
 desktop.ini
